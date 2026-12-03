@@ -1,5 +1,5 @@
 # free-ai-skill-sample
-A free sample AI skill (customer reply) from Check Cadence. Built with AI assistance.
+A free sample AI skill (customer reply) from Check Cadence. Built with AI assistance. Full products (planning tools, not financial advice, built with AI assistance): AI Skills Starter, 3 skills, $9: https://haitham202.gumroad.com/l/dkefrm . AI Skills Pack, 12 skills, $29: https://haitham202.gumroad.com/l/mvpgz . Free Starter Kit: https://haitham202.gumroad.com/l/wrzep
 
 A free sample from the Check Cadence AI Skills Pack. A skill is a short instruction file you paste into your AI assistant. This one asks you for the facts first, then drafts a customer reply that you check before sending.
 

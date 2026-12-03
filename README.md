@@ -40,4 +40,4 @@ Thanks for letting us know,
 Is every fact (14 days, 3 business days) your real policy? Is the tone right for this customer?
 
 ## More
-The full pack has 12 skills (quotes, customer replies, review responses, job ads, invoice follow-ups and more). The link is added here once the Gumroad listing is live.
+The full pack has 12 skills (quotes, customer replies, review responses, job ads, invoice follow-ups and more). Links to the Gumroad listings are at the top of this page.
